@@ -1,0 +1,9 @@
+{
+ "variant": "vllm_merged_fp16",
+ "n_test": 500,
+ "acc": 0.942,
+ "latency_ms_p50": 41.6,
+ "latency_ms_p95": 66.8,
+ "throughput_qps_offline_batch": 603.1,
+ "note": "acc differs from HF merged_fp16 (0.928) on nominally same subset; unexplained"
+}

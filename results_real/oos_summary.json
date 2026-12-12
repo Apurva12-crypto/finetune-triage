@@ -1,0 +1,77 @@
+{
+ "model": "roberta-base",
+ "setup": "7 of 77 Banking77 intents held out as OOS (seeded per run); train on 70 intents; 10% in-scope val split for temperature scaling and abstention threshold (accept 95% of val)",
+ "n_test_in_scope": 2800,
+ "n_test_oos": 280,
+ "per_seed": [
+  {
+   "seed": 0,
+   "in_scope_acc": 0.9404,
+   "temperature": 1.0,
+   "ece_before": 0.0175,
+   "ece_after": 0.0175,
+   "auroc": 0.8551,
+   "thr": 0.7423,
+   "accept": 0.9607,
+   "acc_accepted": 0.961,
+   "oos_reject": 0.35,
+   "oos_false_accept": 0.65,
+   "cov": {
+    "0.9": 0.9766,
+    "0.8": 0.9879,
+    "0.7": 0.9913
+   }
+  },
+  {
+   "seed": 1,
+   "in_scope_acc": 0.9418,
+   "temperature": 1.05,
+   "ece_before": 0.0213,
+   "ece_after": 0.017,
+   "auroc": 0.842,
+   "thr": 0.7843,
+   "accept": 0.9514,
+   "acc_accepted": 0.9651,
+   "oos_reject": 0.4893,
+   "oos_false_accept": 0.5107,
+   "cov": {
+    "0.9": 0.9774,
+    "0.8": 0.9857,
+    "0.7": 0.9913
+   }
+  },
+  {
+   "seed": 2,
+   "in_scope_acc": 0.9439,
+   "temperature": 1.05,
+   "ece_before": 0.0188,
+   "ece_after": 0.0186,
+   "auroc": 0.8673,
+   "thr": 0.8229,
+   "accept": 0.9504,
+   "acc_accepted": 0.9673,
+   "oos_reject": 0.475,
+   "oos_false_accept": 0.525,
+   "cov": {
+    "0.9": 0.9794,
+    "0.8": 0.9866,
+    "0.7": 0.9903
+   }
+  }
+ ],
+ "mean": {
+  "in_scope_acc": 0.942,
+  "ece_before": 0.0192,
+  "ece_after": 0.0177,
+  "auroc_in_vs_oos": 0.8548,
+  "in_scope_accept_rate": 0.9542,
+  "acc_on_accepted": 0.9645,
+  "oos_reject_rate": 0.4381,
+  "oos_false_accept_rate": 0.5619,
+  "acc_at_coverage": {
+   "0.9": 0.9778,
+   "0.8": 0.9867,
+   "0.7": 0.991
+  }
+ }
+}
