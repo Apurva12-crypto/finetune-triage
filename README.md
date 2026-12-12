@@ -1,19 +1,16 @@
-# LoRA / QLoRA fine-tuning for support-ticket triage
+# Fine-tuning vs simpler baselines for intent classification (Banking77)
 
-Fine-tunes a small open model (Qwen2.5-0.5B-Instruct) to read a support ticket and return strict JSON
-(`category`, `priority`, `product`, `needs_human`). Compares the base model, LoRA and QLoRA, studies
-quantization (8-bit / 4-bit base), and serves the merged model with vLLM.
+A measured comparison on real, public data (`PolyAI/banking77`, 77 intents): LoRA-tuned Qwen2.5 (0.5B and 1.5B), TF-IDF + logistic regression, and a fine-tuned RoBERTa-base, each over multiple seeds on the full 3,080-query test set, plus serving latency / cost measurements and a small FastAPI service.
 
-## Design
-- **Synthetic data, template-held-out split.** Test tickets use templates and priority cue phrases never seen in
-  training (2 of 10 templates per category, 2 of 5 cues per level), so the score measures generalisation to new
-  wording. Labels are deterministic functions of the visible text. Synthetic only: this says nothing about real tickets.
-- **Metrics:** JSON validity, exact match on all four fields, per-field accuracy, Wilson 95% CI, tokens/sec, peak GPU memory.
-- **Tests:** `pytest tests` checks no train/test template or cue overlap, label rules, metric correctness.
+**Headline (full training set, mean over 3 seeds):** RoBERTa-base 93.95% > LoRA Qwen2.5-1.5B 92.9% > LoRA Qwen2.5-0.5B 92.4% > TF-IDF 89.4%. A 125M-parameter encoder beat the LoRA-tuned LLMs on accuracy and was far faster per query, so for a closed set of intents the encoder is the better engineering choice. Details, caveats and all numbers below.
 
-## Run
-Open `run_colab.ipynb` on a free T4, or: `python data/make_data.py data`, then `train_qlora.py`, `evaluate.py`,
-`merge_lora.py`, `bench_vllm.py`, `make_report.py`.
+**Not done (stated plainly):** vLLM / TensorRT-LLM serving benchmarks, the Docker image has not been built, and the API has only been tested with a stub model.
+
+## Repo map
+- `real/bank77.py` LoRA fine-tuning + evaluation; `real/encoder_baseline.py` RoBERTa baseline; `real/latency_bench.py` serving benchmark
+- `serve/` FastAPI service, Dockerfile, load test; `tests/` pytest suite; `make_confusion.py` confusion analysis
+- `results_real/` raw per-run metrics and summaries (the numbers in this README come from these files)
+- Older synthetic LoRA/QLoRA study: `train_qlora.py`, `evaluate.py`, `merge_lora.py`, `data/` (see the last section)
 
 ## Main result: Banking77 (real, public data)
 Task: map a real customer banking query to one of 77 intents (`PolyAI/banking77`). The model generates the intent name; accuracy is exact match. Setup: LoRA r=16 on all linear layers, 2 epochs, fp16 autocast, free Kaggle T4. Script: `real/bank77.py`; per-run metrics: `results_real/*.json` and `summary.json`. Every LoRA configuration was run for multiple seeds, and the whole queue was executed twice in separate sessions with matching results.
@@ -57,6 +54,19 @@ Takeaways: merging the adapter roughly halves latency; on this small model quant
 Limits: fixed hyperparameters with no tuning for any model or the baseline; one dataset; encoder baseline not tuned either; latency measured with unoptimised HF generate on a single GPU type.
 
 ## Secondary: controlled synthetic benchmark
+
+### Design (synthetic study)
+- **Synthetic data, template-held-out split.** Test tickets use templates and priority cue phrases never seen in
+  training (2 of 10 templates per category, 2 of 5 cues per level), so the score measures generalisation to new
+  wording. Labels are deterministic functions of the visible text. Synthetic only: this says nothing about real tickets.
+- **Metrics:** JSON validity, exact match on all four fields, per-field accuracy, Wilson 95% CI, tokens/sec, peak GPU memory.
+- **Tests:** `pytest tests` checks no train/test template or cue overlap, label rules, metric correctness.
+
+### Run (synthetic study)
+Open `run_colab.ipynb` on a free T4, or: `python data/make_data.py data`, then `train_qlora.py`, `evaluate.py`,
+`merge_lora.py`, `bench_vllm.py`, `make_report.py`.
+
+
 A templated support-ticket task used to study LoRA vs QLoRA and quantization under a strict held-out-template split. Synthetic data, so use it for method comparison only, not as evidence of real-world accuracy.
 
 ### Synthetic results
