@@ -1,0 +1,14 @@
+{
+ "name": "lora_0.5B_n4000_seed1",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "n_train": 4000,
+ "n_test": 1000,
+ "acc": 0.89,
+ "ci95": [
+  0.8691,
+  0.9079
+ ],
+ "valid_label_rate": 0.996,
+ "train_seconds": 137,
+ "peak_gpu_gb": 9.81
+}

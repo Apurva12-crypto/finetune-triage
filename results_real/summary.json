@@ -1,0 +1,195 @@
+{
+ "dataset": "PolyAI/banking77",
+ "hardware": "free Kaggle T4",
+ "note": "Metrics copied from the per-run JSON written by real/bank77.py (all runs executed twice across two Kaggle sessions; reruns matched within ~0.5 points). Per-run wrong-prediction lists were not exported.",
+ "runs": [
+  {
+   "name": "lora_0.5B_n10003_seed0",
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.9282,
+   "ci95": [
+    0.9186,
+    0.9368
+   ],
+   "valid_label_rate": 0.9994,
+   "train_seconds": 336,
+   "peak_gpu_gb": 9.81
+  },
+  {
+   "name": "lora_0.5B_n10003_seed1",
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.9234,
+   "ci95": [
+    0.9134,
+    0.9323
+   ],
+   "valid_label_rate": 0.9987,
+   "train_seconds": 342,
+   "peak_gpu_gb": 9.81
+  },
+  {
+   "name": "lora_0.5B_n10003_seed2",
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.9211,
+   "ci95": [
+    0.9111,
+    0.9301
+   ],
+   "valid_label_rate": 0.999,
+   "train_seconds": 339,
+   "peak_gpu_gb": 9.78
+  },
+  {
+   "name": "lora_0.5B_n4000_seed0",
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n_train": 4000,
+   "n_test": 1000,
+   "acc": 0.873,
+   "ci95": [
+    0.8509,
+    0.8922
+   ],
+   "valid_label_rate": 0.993,
+   "train_seconds": 134,
+   "peak_gpu_gb": 9.84
+  },
+  {
+   "name": "lora_0.5B_n4000_seed1",
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n_train": 4000,
+   "n_test": 1000,
+   "acc": 0.89,
+   "ci95": [
+    0.8691,
+    0.9079
+   ],
+   "valid_label_rate": 0.996,
+   "train_seconds": 137,
+   "peak_gpu_gb": 9.81
+  },
+  {
+   "name": "lora_0.5B_n4000_seed2",
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "n_train": 4000,
+   "n_test": 1000,
+   "acc": 0.891,
+   "ci95": [
+    0.8702,
+    0.9088
+   ],
+   "valid_label_rate": 0.996,
+   "train_seconds": 137,
+   "peak_gpu_gb": 9.47
+  },
+  {
+   "name": "lora_1.5B_n10003_seed0",
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.9302,
+   "ci95": [
+    0.9206,
+    0.9387
+   ],
+   "valid_label_rate": 0.999,
+   "train_seconds": 694,
+   "peak_gpu_gb": 13.6
+  },
+  {
+   "name": "lora_1.5B_n4000_seed0",
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n_train": 4000,
+   "n_test": 1000,
+   "acc": 0.893,
+   "ci95": [
+    0.8723,
+    0.9107
+   ],
+   "valid_label_rate": 0.998,
+   "train_seconds": 276,
+   "peak_gpu_gb": 13.63
+  },
+  {
+   "name": "lora_1.5B_n4000_seed1",
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n_train": 4000,
+   "n_test": 1000,
+   "acc": 0.894,
+   "ci95": [
+    0.8734,
+    0.9116
+   ],
+   "valid_label_rate": 0.993,
+   "train_seconds": 281,
+   "peak_gpu_gb": 13.61
+  },
+  {
+   "name": "lora_1.5B_n4000_seed2",
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n_train": 4000,
+   "n_test": 1000,
+   "acc": 0.9,
+   "ci95": [
+    0.8798,
+    0.9171
+   ],
+   "valid_label_rate": 0.996,
+   "train_seconds": 281,
+   "peak_gpu_gb": 13.09
+  },
+  {
+   "name": "tfidf_lr_4000",
+   "n_train": 4000,
+   "n_test": 3080,
+   "acc": 0.8445,
+   "ci95": [
+    0.8313,
+    0.8568
+   ]
+  },
+  {
+   "name": "tfidf_lr_10003",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.8942,
+   "ci95": [
+    0.8828,
+    0.9045
+   ]
+  },
+  {
+   "name": "lora_1.5B_n10003_seed1",
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.9279,
+   "ci95": [
+    0.9182,
+    0.9365
+   ],
+   "valid_label_rate": 0.999,
+   "train_seconds": 682,
+   "peak_gpu_gb": 13.6
+  },
+  {
+   "name": "lora_1.5B_n10003_seed2",
+   "model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "n_train": 10003,
+   "n_test": 3080,
+   "acc": 0.9289,
+   "ci95": [
+    0.9193,
+    0.9374
+   ],
+   "valid_label_rate": 0.9997,
+   "train_seconds": 693,
+   "peak_gpu_gb": 13.59
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "model": "Qwen2.5-0.5B + LoRA (seed0 rerun, acc 0.9282 on 3080)",
+ "gpu": "Kaggle T4",
+ "n_test_for_accuracy": 500,
+ "assumed_gpu_usd_per_hr": 0.35,
+ "variants": [
+  {
+   "variant": "merged_fp16",
+   "acc": 0.928,
+   "latency_ms_p50": 143.4,
+   "latency_ms_p95": 293.1,
+   "throughput_qps_batch32": 84.2,
+   "usd_per_1k_queries": 0.00115,
+   "gpu_mem_gb": 1.2
+  },
+  {
+   "variant": "merged_int8",
+   "acc": 0.928,
+   "latency_ms_p50": 562.3,
+   "latency_ms_p95": 1179.2,
+   "throughput_qps_batch32": 23.7,
+   "usd_per_1k_queries": 0.0041,
+   "gpu_mem_gb": 0.87
+  },
+  {
+   "variant": "merged_nf4",
+   "acc": 0.912,
+   "latency_ms_p50": 183.7,
+   "latency_ms_p95": 393.7,
+   "throughput_qps_batch32": 74.6,
+   "usd_per_1k_queries": 0.0013,
+   "gpu_mem_gb": 0.67
+  },
+  {
+   "variant": "peft_unmerged_fp16",
+   "acc": 0.928,
+   "latency_ms_p50": 269.7,
+   "latency_ms_p95": 565.1,
+   "throughput_qps_batch32": 44.3,
+   "usd_per_1k_queries": 0.00219,
+   "gpu_mem_gb": 1.34
+  }
+ ]
+}
