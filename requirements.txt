@@ -1,0 +1,8 @@
+torch
+transformers>=4.44
+peft>=0.12
+bitsandbytes
+accelerate
+datasets
+vllm   # only needed for bench_vllm.py (Colab/Linux GPU)
+pytest

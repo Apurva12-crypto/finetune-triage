@@ -1,0 +1,84 @@
+# LoRA / QLoRA fine-tuning for support-ticket triage
+
+Fine-tunes a small open model (Qwen2.5-0.5B-Instruct) to read a support ticket and return strict JSON
+(`category`, `priority`, `product`, `needs_human`). Compares the base model, LoRA and QLoRA, studies
+quantization (8-bit / 4-bit base), and serves the merged model with vLLM.
+
+## Design
+- **Synthetic data, template-held-out split.** Test tickets use templates and priority cue phrases never seen in
+  training (2 of 10 templates per category, 2 of 5 cues per level), so the score measures generalisation to new
+  wording. Labels are deterministic functions of the visible text. Synthetic only: this says nothing about real tickets.
+- **Metrics:** JSON validity, exact match on all four fields, per-field accuracy, Wilson 95% CI, tokens/sec, peak GPU memory.
+- **Tests:** `pytest tests` checks no train/test template or cue overlap, label rules, metric correctness.
+
+## Run
+Open `run_colab.ipynb` on a free T4, or: `python data/make_data.py data`, then `train_qlora.py`, `evaluate.py`,
+`merge_lora.py`, `bench_vllm.py`, `make_report.py`.
+
+## Main result: Banking77 (real, public data)
+Task: map a real customer banking query to one of 77 intents (`PolyAI/banking77`). The model generates the intent name; accuracy is exact match. Setup: LoRA r=16 on all linear layers, 2 epochs, fp16 autocast, free Kaggle T4. Script: `real/bank77.py`; per-run metrics: `results_real/*.json` and `summary.json`. Every LoRA configuration was run for multiple seeds, and the whole queue was executed twice in separate sessions with matching results.
+
+| Model | Train queries | Test queries | Accuracy per seed | Mean |
+|---|---|---|---|---|
+| TF-IDF + logistic regression | 4,000 | 3,080 | 84.5% (CI 83.1-85.7) | 84.5% |
+| TF-IDF + logistic regression | 10,003 (all) | 3,080 | 89.4% (CI 88.3-90.5) | 89.4% |
+| LoRA Qwen2.5-0.5B | 4,000 | 1,000 | 87.3 / 89.0 / 89.1% | 88.5% |
+| LoRA Qwen2.5-1.5B | 4,000 | 1,000 | 89.3 / 89.4 / 90.0% | 89.6% |
+| **LoRA Qwen2.5-0.5B** | **10,003 (all)** | **3,080** | **92.8 / 92.3 / 92.1%** | **92.4%** |
+| **LoRA Qwen2.5-1.5B** | **10,003 (all)** | **3,080** | **93.0 / 92.8 / 92.9%** | **92.9%** |
+| **RoBERTa-base (125M, full fine-tune)** | **10,003 (all)** | **3,080** | **93.9 / 94.1 / 93.9%** | **93.95%** |
+
+Reading it honestly:
+- **A small fine-tuned encoder beats the LoRA-tuned LLMs on this task.** RoBERTa-base (3 seeds, all 93.9-94.1%, script `real/encoder_baseline.py`) scores about 1 point above LoRA 1.5B and 1.5 points above LoRA 0.5B on the same 3,080 test queries, trains in under 3 minutes, and answers a single query in about 9 ms versus 143 ms for the merged 0.5B LLM (see Serving). Confidence intervals overlap a little (each is about +/-0.9 points), so call it a clear practical edge rather than a proven gap. For closed-set intent classification, an encoder is the better engineering choice; the LLM route only makes sense if the same model must also handle open-ended generation.
+- On the identical full test set, fine-tuned 0.5B (92.4% mean over 3 seeds, all seeds 92.1-92.8%) beats the strongest classical baseline (89.4%), with a seed spread of under 1 point. The 1.5B model scores 92.9% (3 seeds, 92.8-93.0%).
+- 1.5B is only about 0.5 points above 0.5B on full data (92.9% vs 92.4%) and about 1 point at 4,000 queries; the confidence intervals overlap heavily, so a bigger model is at best slightly better here for roughly 2x the training time. More training data helped much more (88.5% to 92.4% for 0.5B).
+- At 4,000 training queries the LoRA models (88.5-89.6%) are above TF-IDF at the same size (84.5%), but those LoRA runs use a 1,000-query subset of the test set, so treat that comparison as suggestive.
+- Outputs were a valid intent name 99.3-99.9% of the time. A 0.5B run on the full data takes about 6 minutes of training on a T4; 1.5B about 12 minutes.
+
+Failure analysis (`results_real/failure_examples.md`): errors concentrate on near-synonymous intents, for example `get_disposable_virtual_card` vs `getting_virtual_card`, `pending_transfer` vs `balance_not_updated_after_bank_transfer`, and `visa_or_mastercard` vs `supported_cards_and_currencies`. Several queries are ambiguous or arguably mislabeled, so the ceiling on this dataset is below 100%.
+
+Full confusion analysis for LoRA 0.5B (221 errors on 3,080): `results_real/confusion_lora_0.5B.md`. The top confusions are all semantically adjacent intents (`transfer_timing` -> `balance_not_updated_after_bank_transfer`, `top_up_failed` -> `pending_top_up`, `card_payment_not_recognised` -> `compromised_card`). The heatmap PNG was generated on Kaggle but not copied back; `make_confusion.py` regenerates it from `preds/`.
+
+## Serving: latency, throughput, cost (`real/latency_bench.py`)
+Merged/quantized variants of the LoRA 0.5B model on one Kaggle T4, plain HF `generate` (max 14 new tokens), accuracy on a 500-query subset, latency over 150 single queries, throughput at batch 32. Cost assumes a T4 at $0.35/hr (my assumption, not a measured bill).
+
+| Variant | Acc (500) | p50 / p95 latency | Throughput (b=32) | USD per 1k queries | GPU mem |
+|---|---|---|---|---|---|
+| PEFT adapter, unmerged fp16 | 92.8% | 270 / 565 ms | 44 qps | 0.0022 | 1.34 GB |
+| **Merged fp16** | **92.8%** | **143 / 293 ms** | **84 qps** | **0.0012** | 1.20 GB |
+| Merged INT8 (bitsandbytes) | 92.8% | 562 / 1179 ms | 24 qps | 0.0041 | 0.87 GB |
+| Merged NF4 4-bit | 91.2% | 184 / 394 ms | 75 qps | 0.0013 | 0.67 GB |
+
+Takeaways: merging the adapter roughly halves latency; on this small model quantization saves memory but not time (bitsandbytes INT8 is slower than fp16, and NF4 costs 1.6 accuracy points). The comparison point is RoBERTa-base at about 9 ms p50 for one query (measured on seeds 0 and 1). No batch throughput was measured for RoBERTa, so no cost-per-query is claimed for it. vLLM / TensorRT-LLM were not run; they would likely shrink the LLM numbers, but I have no measurements.
+
+## API (`serve/`)
+`serve/app.py` is a FastAPI service (`/classify`, `/health`) with dynamic micro-batching (max batch 16, 8 ms wait), `serve/Dockerfile`, and `serve/loadtest.py`. Tested with a stub backend (`tests/test_api.py`, 3 tests, 8 tests in the repo pass). The Docker image has not been built and the service has not been load-tested against the real model.
+
+Limits: fixed hyperparameters with no tuning for any model or the baseline; one dataset; encoder baseline not tuned either; latency measured with unoptimised HF generate on a single GPU type.
+
+## Secondary: controlled synthetic benchmark
+A templated support-ticket task used to study LoRA vs QLoRA and quantization under a strict held-out-template split. Synthetic data, so use it for method comparison only, not as evidence of real-world accuracy.
+
+### Synthetic results
+Held-out test set: 500 tickets whose templates and priority cue phrases never appear in training. Qwen2.5-0.5B-Instruct, r=16, one run (single seed), free Kaggle T4. Raw output for every run is in `results/*.json`.
+
+| Run | Exact match (95% Wilson CI) | JSON valid | tok/s | Peak GPU GB |
+|---|---|---|---|---|
+| 1. Base, no fine-tuning | 0.000 (0.000-0.008) | 0.998 | 428 | 1.13 |
+| 2. QLoRA (NF4) | 0.578 (0.534-0.621) | 1.000 | 253 | 1.20 |
+| 3. LoRA (fp16) | **0.676 (0.634-0.716)** | 1.000 | 260 | 1.20 |
+| 4. QLoRA adapter on 8-bit base | 0.574 (0.530-0.617) | 0.994 | 137 | 0.84 |
+| 5. QLoRA adapter on 4-bit base | 0.570 (0.526-0.613) | 1.000 | 210 | 0.69 |
+
+Per-field accuracy: QLoRA category 0.912 / priority 0.690 / product 0.998 / needs_human 0.846; LoRA category 0.912 / priority 0.760 / product 1.000 / needs_human 0.892.
+
+What the numbers say:
+- Fine-tuning takes exact match from 0 to 0.58-0.68; the base model already writes valid JSON but gets the labels wrong.
+- Plain LoRA scored higher than QLoRA here (CIs barely separate). One seed only, so treat the gap as indicative, not established.
+- Running the QLoRA adapter on an 8-bit or 4-bit base cost about 1 point of exact match (inside the CI) and cut peak GPU memory from 1.20 to 0.69 GB at 4-bit.
+
+## Limits
+- Priority is the weak field (0.69-0.76): test tickets use cue phrases never seen in training, so the model must generalise wording rather than recall it.
+- Single seed unless stated; 0.5B model; synthetic tickets with templated language, so results do not transfer to real support data.
+- vLLM and TensorRT-LLM serving were not benchmarked (see Serving in the main section for HF-generate latency).
+- 8-bit/4-bit rows measure the QLoRA adapter applied to a quantized base, not a post-training quantization of the merged model.
