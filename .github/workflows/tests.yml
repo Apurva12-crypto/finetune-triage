@@ -1,0 +1,13 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install CPU-only test dependencies (no torch / GPU needed)
+        run: pip install numpy pytest fastapi httpx pydantic "uvicorn[standard]"
+      - name: Run tests
+        run: python -m pytest -q tests
