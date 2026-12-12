@@ -1,0 +1,500 @@
+{"text": "Low priority for us. Tax is wrong on the $79 Mobile App invoice.", "label": {"category": "billing", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Needs attention in the next few days. A mobile widget for Chat Widget would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Please let me pin favourites in Payments. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "I want to return the Billing Portal device I received. Emergency: all users are locked out.", "label": {"category": "shipping", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It affects a few users. Login to Billing Portal works on web but not on tablet.", "label": {"category": "login", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Remove Chat Widget from my account permanently. Down for everyone right now.", "label": {"category": "cancellation", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Please let me pin favourites in Mobile App.", "label": {"category": "feature_request", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Down for everyone right now. Remove API from my account permanently.", "label": {"category": "cancellation", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "I want to return the Billing Portal device I received. Down for everyone right now.", "label": {"category": "shipping", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It is hurting our revenue. Remove Billing Portal from my account permanently.", "label": {"category": "cancellation", "priority": "high", "product": "Billing Portal", "needs_human": true}}
+{"text": "Down for everyone right now. I want to return the Chat Widget device I received.", "label": {"category": "shipping", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "It is hurting our revenue. Remove Mobile App from my account permanently.", "label": {"category": "cancellation", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "Coupon not applied, I paid $29 for Billing Portal. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "I am locked out of Payments on my new phone. Emergency: all users are locked out.", "label": {"category": "login", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Not important at all. Remove Payments from my account permanently.", "label": {"category": "cancellation", "priority": "low", "product": "Payments", "needs_human": true}}
+{"text": "It is hurting our revenue. Coupon not applied, I paid $29 for Mobile App.", "label": {"category": "billing", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "It affects a few users. Dark mode in Payments makes the text unreadable.", "label": {"category": "bug", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Remove API from my account permanently. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "Our deadline is tomorrow. A mobile widget for Billing Portal would be great.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Not important at all. Coupon not applied, I paid $29 for API.", "label": {"category": "billing", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Sync between Dashboard and my phone drops 10 records.", "label": {"category": "bug", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Dark mode in Dashboard makes the text unreadable. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Coupon not applied, I paid $49 for Mobile App. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Needs attention in the next few days. Customs is holding my Dashboard shipment.", "label": {"category": "shipping", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Low priority for us. Tax is wrong on the $29 API invoice.", "label": {"category": "billing", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Tax is wrong on the $29 Payments invoice. Not important at all.", "label": {"category": "billing", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "I am locked out of Dashboard on my new phone. Down for everyone right now.", "label": {"category": "login", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Down for everyone right now. Remove Billing Portal from my account permanently.", "label": {"category": "cancellation", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Low priority for us. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Coupon not applied, I paid $9 for Dashboard.", "label": {"category": "billing", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Tax is wrong on the $9 Chat Widget invoice. It is hurting our revenue.", "label": {"category": "billing", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Sync between Billing Portal and my phone drops 4 records. Emergency: all users are locked out.", "label": {"category": "bug", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Coupon not applied, I paid $250 for Mobile App. It is hurting our revenue.", "label": {"category": "billing", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "I want to return the Dashboard device I received. Emergency: all users are locked out.", "label": {"category": "shipping", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Low priority for us. Tax is wrong on the $120 Chat Widget invoice.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Coupon not applied, I paid $99 for Dashboard. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Down for everyone right now. I want to return the Chat Widget device I received.", "label": {"category": "shipping", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "It affects a few users. I want to return the API device I received.", "label": {"category": "shipping", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Remove Dashboard from my account permanently. Not important at all.", "label": {"category": "cancellation", "priority": "low", "product": "Dashboard", "needs_human": true}}
+{"text": "Dark mode in Mobile App makes the text unreadable. Not important at all.", "label": {"category": "bug", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Unsubscribe me from Billing Portal and confirm by email. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Dark mode in Chat Widget makes the text unreadable. It is hurting our revenue.", "label": {"category": "bug", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Login to Dashboard works on web but not on tablet. Needs attention in the next few days.", "label": {"category": "login", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Dark mode in API makes the text unreadable. Emergency: all users are locked out.", "label": {"category": "bug", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Down for everyone right now. Sync between Dashboard and my phone drops 12 records.", "label": {"category": "bug", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "It affects a few users. Remove API from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Coupon not applied, I paid $29 for Chat Widget. Down for everyone right now.", "label": {"category": "billing", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Emergency: all users are locked out. Dark mode in Payments makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Needs attention in the next few days. Login to Billing Portal works on web but not on tablet.", "label": {"category": "login", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Sync between API and my phone drops 26 records. It is hurting our revenue.", "label": {"category": "bug", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Coupon not applied, I paid $99 for Chat Widget. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Not important at all. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "It affects a few users. Sync between Mobile App and my phone drops 14 records.", "label": {"category": "bug", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "It affects a few users. Unsubscribe me from Dashboard and confirm by email.", "label": {"category": "cancellation", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "Down for everyone right now. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Low priority for us. Sync between Dashboard and my phone drops 12 records.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Not important at all. I want to return the API device I received.", "label": {"category": "shipping", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "I am locked out of Mobile App on my new phone. It is hurting our revenue.", "label": {"category": "login", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Customs is holding my Chat Widget shipment. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "I want to return the API device I received. Low priority for us.", "label": {"category": "shipping", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "I want to return the Chat Widget device I received. Needs attention in the next few days.", "label": {"category": "shipping", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Tax is wrong on the $99 Chat Widget invoice. Emergency: all users are locked out.", "label": {"category": "billing", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Our deadline is tomorrow. I am locked out of API on my new phone.", "label": {"category": "login", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Down for everyone right now. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "I want to return the Mobile App device I received. Down for everyone right now.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Dark mode in API makes the text unreadable. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Login to Payments works on web but not on tablet. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Please let me pin favourites in Chat Widget. Our deadline is tomorrow.", "label": {"category": "feature_request", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Dark mode in Dashboard makes the text unreadable. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "It is hurting our revenue. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "I want to return the Mobile App device I received. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Customs is holding my Dashboard shipment. It is hurting our revenue.", "label": {"category": "shipping", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Down for everyone right now. Coupon not applied, I paid $99 for Billing Portal.", "label": {"category": "billing", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "A mobile widget for Chat Widget would be great. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Please let me pin favourites in API. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Low priority for us. Remove Dashboard from my account permanently.", "label": {"category": "cancellation", "priority": "low", "product": "Dashboard", "needs_human": true}}
+{"text": "Customs is holding my Mobile App shipment. It is hurting our revenue.", "label": {"category": "shipping", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Coupon not applied, I paid $49 for API. Emergency: all users are locked out.", "label": {"category": "billing", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "It affects a few users. A mobile widget for Payments would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Please let me pin favourites in Dashboard. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Tax is wrong on the $9 Mobile App invoice. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Sync between Billing Portal and my phone drops 28 records.", "label": {"category": "bug", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Remove Mobile App from my account permanently. Needs attention in the next few days.", "label": {"category": "cancellation", "priority": "medium", "product": "Mobile App", "needs_human": true}}
+{"text": "Dark mode in Dashboard makes the text unreadable. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "I want to return the Mobile App device I received. Down for everyone right now.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Not important at all. A mobile widget for Mobile App would be great.", "label": {"category": "feature_request", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Remove Chat Widget from my account permanently. Low priority for us.", "label": {"category": "cancellation", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "I am locked out of Chat Widget on my new phone. It is hurting our revenue.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Remove Chat Widget from my account permanently. Low priority for us.", "label": {"category": "cancellation", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "I want to return the API device I received. Low priority for us.", "label": {"category": "shipping", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Not important at all. Coupon not applied, I paid $99 for API.", "label": {"category": "billing", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Sync between Billing Portal and my phone drops 21 records. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Sync between Billing Portal and my phone drops 11 records. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "I want to return the Chat Widget device I received. It affects a few users.", "label": {"category": "shipping", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Customs is holding my Mobile App shipment. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Emergency: all users are locked out. I want to return the API device I received.", "label": {"category": "shipping", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Customs is holding my Mobile App shipment. It affects a few users.", "label": {"category": "shipping", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "It is hurting our revenue. Coupon not applied, I paid $250 for API.", "label": {"category": "billing", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "It is hurting our revenue. I am locked out of Mobile App on my new phone.", "label": {"category": "login", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "I want to return the Chat Widget device I received. Emergency: all users are locked out.", "label": {"category": "shipping", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Remove API from my account permanently. Needs attention in the next few days.", "label": {"category": "cancellation", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "It is hurting our revenue. Sync between Mobile App and my phone drops 3 records.", "label": {"category": "bug", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Tax is wrong on the $120 Chat Widget invoice. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Customs is holding my Billing Portal shipment. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Dark mode in Payments makes the text unreadable. It is hurting our revenue.", "label": {"category": "bug", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "I am locked out of Billing Portal on my new phone. It is hurting our revenue.", "label": {"category": "login", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Customs is holding my API shipment. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Unsubscribe me from Billing Portal and confirm by email. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Coupon not applied, I paid $79 for Dashboard. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Not important at all. Customs is holding my Dashboard shipment.", "label": {"category": "shipping", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Low priority for us. Customs is holding my API shipment.", "label": {"category": "shipping", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "I am locked out of Chat Widget on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Needs attention in the next few days. Tax is wrong on the $99 Payments invoice.", "label": {"category": "billing", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Tax is wrong on the $9 Payments invoice. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "It affects a few users. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Dark mode in Mobile App makes the text unreadable. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "A mobile widget for Billing Portal would be great. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It affects a few users. Login to Dashboard works on web but not on tablet.", "label": {"category": "login", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Please let me pin favourites in API. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Login to Billing Portal works on web but not on tablet. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Coupon not applied, I paid $250 for Mobile App. Our deadline is tomorrow.", "label": {"category": "billing", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "Please let me pin favourites in API. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Tax is wrong on the $900 API invoice.", "label": {"category": "billing", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Down for everyone right now. Dark mode in Billing Portal makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It affects a few users. I am locked out of API on my new phone.", "label": {"category": "login", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Remove Dashboard from my account permanently. Down for everyone right now.", "label": {"category": "cancellation", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Unsubscribe me from API and confirm by email. It is hurting our revenue.", "label": {"category": "cancellation", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "Low priority for us. Tax is wrong on the $900 Dashboard invoice.", "label": {"category": "billing", "priority": "low", "product": "Dashboard", "needs_human": true}}
+{"text": "Login to API works on web but not on tablet. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Tax is wrong on the $250 Dashboard invoice.", "label": {"category": "billing", "priority": "high", "product": "Dashboard", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Tax is wrong on the $900 API invoice.", "label": {"category": "billing", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "Needs attention in the next few days. Remove Mobile App from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "Mobile App", "needs_human": true}}
+{"text": "Down for everyone right now. Sync between Payments and my phone drops 8 records.", "label": {"category": "bug", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "It is hurting our revenue. Login to Mobile App works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "A mobile widget for Mobile App would be great. Needs attention in the next few days.", "label": {"category": "feature_request", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "I am locked out of API on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Emergency: all users are locked out. I am locked out of Chat Widget on my new phone.", "label": {"category": "login", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "I am locked out of Chat Widget on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Low priority for us. Dark mode in Payments makes the text unreadable.", "label": {"category": "bug", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Not important at all. Sync between API and my phone drops 6 records.", "label": {"category": "bug", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Dark mode in API makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Please let me pin favourites in Billing Portal. It is hurting our revenue.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "I am locked out of Mobile App on my new phone. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Needs attention in the next few days. Tax is wrong on the $79 Chat Widget invoice.", "label": {"category": "billing", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Tax is wrong on the $99 Payments invoice. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Needs attention in the next few days. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Customs is holding my Chat Widget shipment. Low priority for us.", "label": {"category": "shipping", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Needs attention in the next few days. A mobile widget for API would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Customs is holding my Payments shipment. It affects a few users.", "label": {"category": "shipping", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "It is hurting our revenue. Remove Payments from my account permanently.", "label": {"category": "cancellation", "priority": "high", "product": "Payments", "needs_human": true}}
+{"text": "Remove Mobile App from my account permanently. It is hurting our revenue.", "label": {"category": "cancellation", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Remove API from my account permanently.", "label": {"category": "cancellation", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "A mobile widget for Chat Widget would be great. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "It is hurting our revenue. Remove Payments from my account permanently.", "label": {"category": "cancellation", "priority": "high", "product": "Payments", "needs_human": true}}
+{"text": "It affects a few users. A mobile widget for Billing Portal would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Login to Payments works on web but not on tablet. Down for everyone right now.", "label": {"category": "login", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Not important at all. Coupon not applied, I paid $79 for Chat Widget.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "It affects a few users. I want to return the Mobile App device I received.", "label": {"category": "shipping", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Login to Chat Widget works on web but not on tablet. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Tax is wrong on the $19 Chat Widget invoice. Emergency: all users are locked out.", "label": {"category": "billing", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Dark mode in Dashboard makes the text unreadable. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "I want to return the Dashboard device I received. Needs attention in the next few days.", "label": {"category": "shipping", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Sync between Chat Widget and my phone drops 11 records.", "label": {"category": "bug", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "It is hurting our revenue. Sync between Billing Portal and my phone drops 10 records.", "label": {"category": "bug", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Low priority for us. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "It affects a few users. Customs is holding my API shipment.", "label": {"category": "shipping", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "It affects a few users. Please let me pin favourites in Dashboard.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "It affects a few users. Coupon not applied, I paid $9 for Billing Portal.", "label": {"category": "billing", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Sync between Chat Widget and my phone drops 27 records. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "I am locked out of Billing Portal on my new phone. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Please let me pin favourites in API. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Customs is holding my Mobile App shipment. Down for everyone right now.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "I want to return the Payments device I received. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "Down for everyone right now. I am locked out of Mobile App on my new phone.", "label": {"category": "login", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Tax is wrong on the $480 Payments invoice. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Payments", "needs_human": true}}
+{"text": "Needs attention in the next few days. Coupon not applied, I paid $900 for API.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Not important at all. Tax is wrong on the $480 Payments invoice.", "label": {"category": "billing", "priority": "low", "product": "Payments", "needs_human": true}}
+{"text": "A mobile widget for Dashboard would be great. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Our deadline is tomorrow. A mobile widget for Payments would be great.", "label": {"category": "feature_request", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "Remove Mobile App from my account permanently. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Please let me pin favourites in Payments. Low priority for us.", "label": {"category": "feature_request", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "I am locked out of Mobile App on my new phone. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Login to Chat Widget works on web but not on tablet. It is hurting our revenue.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "I am locked out of Chat Widget on my new phone. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Customs is holding my Billing Portal shipment. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Low priority for us. Please let me pin favourites in Payments.", "label": {"category": "feature_request", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "It affects a few users. Tax is wrong on the $250 Payments invoice.", "label": {"category": "billing", "priority": "medium", "product": "Payments", "needs_human": true}}
+{"text": "Needs attention in the next few days. Dark mode in Mobile App makes the text unreadable.", "label": {"category": "bug", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Login to Dashboard works on web but not on tablet. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Login to Payments works on web but not on tablet. Down for everyone right now.", "label": {"category": "login", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Customs is holding my Mobile App shipment. Emergency: all users are locked out.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Tax is wrong on the $900 API invoice. Emergency: all users are locked out.", "label": {"category": "billing", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "A mobile widget for Payments would be great. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Unsubscribe me from Mobile App and confirm by email. It is hurting our revenue.", "label": {"category": "cancellation", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "It affects a few users. A mobile widget for Payments would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Sync between Mobile App and my phone drops 23 records. Not important at all.", "label": {"category": "bug", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Not important at all. Unsubscribe me from Mobile App and confirm by email.", "label": {"category": "cancellation", "priority": "low", "product": "Mobile App", "needs_human": true}}
+{"text": "Low priority for us. I want to return the Billing Portal device I received.", "label": {"category": "shipping", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Dark mode in API makes the text unreadable. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Low priority for us. Unsubscribe me from Payments and confirm by email.", "label": {"category": "cancellation", "priority": "low", "product": "Payments", "needs_human": true}}
+{"text": "Remove Chat Widget from my account permanently. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Sync between Mobile App and my phone drops 30 records.", "label": {"category": "bug", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "It is hurting our revenue. Tax is wrong on the $120 API invoice.", "label": {"category": "billing", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "Not important at all. Remove Mobile App from my account permanently.", "label": {"category": "cancellation", "priority": "low", "product": "Mobile App", "needs_human": true}}
+{"text": "Unsubscribe me from API and confirm by email. It affects a few users.", "label": {"category": "cancellation", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Low priority for us. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "It affects a few users. Customs is holding my Chat Widget shipment.", "label": {"category": "shipping", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Not important at all. Sync between Dashboard and my phone drops 29 records.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Remove API from my account permanently.", "label": {"category": "cancellation", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "I am locked out of Chat Widget on my new phone. It is hurting our revenue.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "It is hurting our revenue. I am locked out of Billing Portal on my new phone.", "label": {"category": "login", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "It affects a few users. Sync between Billing Portal and my phone drops 6 records.", "label": {"category": "bug", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "I want to return the Billing Portal device I received. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Coupon not applied, I paid $9 for Chat Widget.", "label": {"category": "billing", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "It affects a few users. Coupon not applied, I paid $79 for Payments.", "label": {"category": "billing", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Our deadline is tomorrow. I want to return the Chat Widget device I received.", "label": {"category": "shipping", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "A mobile widget for API would be great. Low priority for us.", "label": {"category": "feature_request", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Please let me pin favourites in Dashboard.", "label": {"category": "feature_request", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Please let me pin favourites in Payments. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Low priority for us. Customs is holding my Chat Widget shipment.", "label": {"category": "shipping", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Login to Billing Portal works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "I want to return the API device I received. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Low priority for us. A mobile widget for API would be great.", "label": {"category": "feature_request", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Down for everyone right now. A mobile widget for API would be great.", "label": {"category": "feature_request", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Down for everyone right now. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "A mobile widget for Chat Widget would be great. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Coupon not applied, I paid $49 for Chat Widget.", "label": {"category": "billing", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Please let me pin favourites in Dashboard. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "It affects a few users. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "A mobile widget for Billing Portal would be great. Our deadline is tomorrow.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Login to Dashboard works on web but not on tablet. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Dark mode in Dashboard makes the text unreadable. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Down for everyone right now. Login to Chat Widget works on web but not on tablet.", "label": {"category": "login", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Login to Chat Widget works on web but not on tablet. Emergency: all users are locked out.", "label": {"category": "login", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Emergency: all users are locked out. Unsubscribe me from Dashboard and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Customs is holding my Payments shipment. Emergency: all users are locked out.", "label": {"category": "shipping", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "It is hurting our revenue. Login to Chat Widget works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Tax is wrong on the $480 Dashboard invoice. Our deadline is tomorrow.", "label": {"category": "billing", "priority": "high", "product": "Dashboard", "needs_human": true}}
+{"text": "I am locked out of Billing Portal on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "It is hurting our revenue. Unsubscribe me from API and confirm by email.", "label": {"category": "cancellation", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "Please let me pin favourites in Billing Portal. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Needs attention in the next few days. Remove Chat Widget from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "Chat Widget", "needs_human": true}}
+{"text": "It is hurting our revenue. Login to Dashboard works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Not important at all. A mobile widget for Chat Widget would be great.", "label": {"category": "feature_request", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Dark mode in Payments makes the text unreadable. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Coupon not applied, I paid $29 for Chat Widget. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Remove Dashboard from my account permanently. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Emergency: all users are locked out. Coupon not applied, I paid $19 for Chat Widget.", "label": {"category": "billing", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Login to Chat Widget works on web but not on tablet. Needs attention in the next few days.", "label": {"category": "login", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "A mobile widget for Mobile App would be great. It is hurting our revenue.", "label": {"category": "feature_request", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Customs is holding my Billing Portal shipment. Down for everyone right now.", "label": {"category": "shipping", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It is hurting our revenue. A mobile widget for Mobile App would be great.", "label": {"category": "feature_request", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Unsubscribe me from Chat Widget and confirm by email. It is hurting our revenue.", "label": {"category": "cancellation", "priority": "high", "product": "Chat Widget", "needs_human": true}}
+{"text": "Please let me pin favourites in Dashboard. Needs attention in the next few days.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "It is hurting our revenue. Login to Chat Widget works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Remove API from my account permanently. Low priority for us.", "label": {"category": "cancellation", "priority": "low", "product": "API", "needs_human": true}}
+{"text": "Needs attention in the next few days. Remove API from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Down for everyone right now. I want to return the API device I received.", "label": {"category": "shipping", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "I am locked out of Payments on my new phone. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Sync between API and my phone drops 26 records. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Sync between Billing Portal and my phone drops 26 records. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Tax is wrong on the $49 Chat Widget invoice. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Not important at all. Login to Dashboard works on web but not on tablet.", "label": {"category": "login", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "It affects a few users. I am locked out of Chat Widget on my new phone.", "label": {"category": "login", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Sync between Mobile App and my phone drops 9 records. Emergency: all users are locked out.", "label": {"category": "bug", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Coupon not applied, I paid $49 for Payments. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Not important at all. Unsubscribe me from API and confirm by email.", "label": {"category": "cancellation", "priority": "low", "product": "API", "needs_human": true}}
+{"text": "It affects a few users. A mobile widget for API would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Down for everyone right now. Please let me pin favourites in Dashboard.", "label": {"category": "feature_request", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "It is hurting our revenue. Please let me pin favourites in Payments.", "label": {"category": "feature_request", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "It is hurting our revenue. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Login to Payments works on web but not on tablet. It is hurting our revenue.", "label": {"category": "login", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "It affects a few users. Tax is wrong on the $900 Dashboard invoice.", "label": {"category": "billing", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "Sync between API and my phone drops 27 records. Low priority for us.", "label": {"category": "bug", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Needs attention in the next few days. A mobile widget for Chat Widget would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Down for everyone right now. Customs is holding my Payments shipment.", "label": {"category": "shipping", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "I am locked out of Billing Portal on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Login to API works on web but not on tablet. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Needs attention in the next few days. Please let me pin favourites in Dashboard.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Needs attention in the next few days. Coupon not applied, I paid $19 for API.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "I want to return the Dashboard device I received. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Low priority for us. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Sync between Chat Widget and my phone drops 25 records.", "label": {"category": "bug", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "I am locked out of API on my new phone. Not important at all.", "label": {"category": "login", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Low priority for us. Remove Billing Portal from my account permanently.", "label": {"category": "cancellation", "priority": "low", "product": "Billing Portal", "needs_human": true}}
+{"text": "Dark mode in Chat Widget makes the text unreadable. Our deadline is tomorrow.", "label": {"category": "bug", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "It is hurting our revenue. Login to Payments works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "Sync between Billing Portal and my phone drops 9 records. Low priority for us.", "label": {"category": "bug", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Coupon not applied, I paid $480 for Billing Portal. Emergency: all users are locked out.", "label": {"category": "billing", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Unsubscribe me from Dashboard and confirm by email. Low priority for us.", "label": {"category": "cancellation", "priority": "low", "product": "Dashboard", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Please let me pin favourites in Mobile App.", "label": {"category": "feature_request", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Customs is holding my Billing Portal shipment.", "label": {"category": "shipping", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Customs is holding my Dashboard shipment. Not important at all.", "label": {"category": "shipping", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "It is hurting our revenue. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Emergency: all users are locked out. A mobile widget for Payments would be great.", "label": {"category": "feature_request", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Down for everyone right now. Customs is holding my Chat Widget shipment.", "label": {"category": "shipping", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Low priority for us. Sync between Mobile App and my phone drops 25 records.", "label": {"category": "bug", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Unsubscribe me from API and confirm by email. It affects a few users.", "label": {"category": "cancellation", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Down for everyone right now. Dark mode in Payments makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Not important at all. Coupon not applied, I paid $79 for Billing Portal.", "label": {"category": "billing", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "It is hurting our revenue. Remove Dashboard from my account permanently.", "label": {"category": "cancellation", "priority": "high", "product": "Dashboard", "needs_human": true}}
+{"text": "It affects a few users. Sync between Billing Portal and my phone drops 22 records.", "label": {"category": "bug", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "It affects a few users. Please let me pin favourites in API.", "label": {"category": "feature_request", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Down for everyone right now. Tax is wrong on the $99 API invoice.", "label": {"category": "billing", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Not important at all. Unsubscribe me from Chat Widget and confirm by email.", "label": {"category": "cancellation", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Emergency: all users are locked out. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Unsubscribe me from Billing Portal and confirm by email. Down for everyone right now.", "label": {"category": "cancellation", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Low priority for us. Remove Billing Portal from my account permanently.", "label": {"category": "cancellation", "priority": "low", "product": "Billing Portal", "needs_human": true}}
+{"text": "Sync between Mobile App and my phone drops 27 records. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Dark mode in Mobile App makes the text unreadable. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Needs attention in the next few days. Login to Billing Portal works on web but not on tablet.", "label": {"category": "login", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "It affects a few users. Tax is wrong on the $79 API invoice.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Coupon not applied, I paid $79 for Billing Portal. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "I am locked out of Mobile App on my new phone. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Customs is holding my Dashboard shipment. It is hurting our revenue.", "label": {"category": "shipping", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Unsubscribe me from Mobile App and confirm by email. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "Sync between API and my phone drops 25 records. Low priority for us.", "label": {"category": "bug", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Unsubscribe me from Chat Widget and confirm by email. Not important at all.", "label": {"category": "cancellation", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Remove Payments from my account permanently. Not important at all.", "label": {"category": "cancellation", "priority": "low", "product": "Payments", "needs_human": true}}
+{"text": "Our deadline is tomorrow. I am locked out of Payments on my new phone.", "label": {"category": "login", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "Remove Mobile App from my account permanently. Down for everyone right now.", "label": {"category": "cancellation", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Needs attention in the next few days. Unsubscribe me from API and confirm by email.", "label": {"category": "cancellation", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Login to Mobile App works on web but not on tablet. Down for everyone right now.", "label": {"category": "login", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Down for everyone right now. I am locked out of Payments on my new phone.", "label": {"category": "login", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "It affects a few users. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Coupon not applied, I paid $29 for Dashboard. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Sync between Chat Widget and my phone drops 4 records. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Low priority for us. Sync between Mobile App and my phone drops 21 records.", "label": {"category": "bug", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "It affects a few users. Sync between Billing Portal and my phone drops 26 records.", "label": {"category": "bug", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Customs is holding my Billing Portal shipment. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "I want to return the API device I received. It affects a few users.", "label": {"category": "shipping", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Low priority for us. Sync between Chat Widget and my phone drops 22 records.", "label": {"category": "bug", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Coupon not applied, I paid $9 for Dashboard.", "label": {"category": "billing", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Emergency: all users are locked out. I want to return the Billing Portal device I received.", "label": {"category": "shipping", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It is hurting our revenue. Please let me pin favourites in Dashboard.", "label": {"category": "feature_request", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "It is hurting our revenue. Coupon not applied, I paid $19 for Mobile App.", "label": {"category": "billing", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "It affects a few users. Coupon not applied, I paid $120 for Mobile App.", "label": {"category": "billing", "priority": "medium", "product": "Mobile App", "needs_human": true}}
+{"text": "A mobile widget for Payments would be great. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Remove Billing Portal from my account permanently. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "Billing Portal", "needs_human": true}}
+{"text": "I am locked out of Billing Portal on my new phone. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Customs is holding my Chat Widget shipment. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "It affects a few users. A mobile widget for API would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Please let me pin favourites in Mobile App. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Unsubscribe me from Mobile App and confirm by email.", "label": {"category": "cancellation", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "Down for everyone right now. Login to Mobile App works on web but not on tablet.", "label": {"category": "login", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "A mobile widget for Chat Widget would be great. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Please let me pin favourites in Billing Portal.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Down for everyone right now. Coupon not applied, I paid $79 for Payments.", "label": {"category": "billing", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Tax is wrong on the $29 Chat Widget invoice. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Not important at all. Please let me pin favourites in Mobile App.", "label": {"category": "feature_request", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "I am locked out of Dashboard on my new phone. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "A mobile widget for Chat Widget would be great. It affects a few users.", "label": {"category": "feature_request", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "A mobile widget for Billing Portal would be great. Our deadline is tomorrow.", "label": {"category": "feature_request", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Unsubscribe me from Mobile App and confirm by email. Needs attention in the next few days.", "label": {"category": "cancellation", "priority": "medium", "product": "Mobile App", "needs_human": true}}
+{"text": "I am locked out of Mobile App on my new phone. Needs attention in the next few days.", "label": {"category": "login", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Down for everyone right now. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Tax is wrong on the $120 API invoice. Needs attention in the next few days.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": true}}
+{"text": "Needs attention in the next few days. Coupon not applied, I paid $19 for API.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Login to Payments works on web but not on tablet. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Sync between Billing Portal and my phone drops 12 records. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "I am locked out of Payments on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Sync between Dashboard and my phone drops 16 records. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "It affects a few users. Customs is holding my Billing Portal shipment.", "label": {"category": "shipping", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Sync between Payments and my phone drops 22 records. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Please let me pin favourites in Chat Widget. Down for everyone right now.", "label": {"category": "feature_request", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Sync between API and my phone drops 8 records. It is hurting our revenue.", "label": {"category": "bug", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Sync between API and my phone drops 18 records.", "label": {"category": "bug", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Tax is wrong on the $99 API invoice. Our deadline is tomorrow.", "label": {"category": "billing", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Tax is wrong on the $79 Dashboard invoice.", "label": {"category": "billing", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Unsubscribe me from Chat Widget and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Not important at all. I want to return the Mobile App device I received.", "label": {"category": "shipping", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Down for everyone right now. Remove Dashboard from my account permanently.", "label": {"category": "cancellation", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Tax is wrong on the $250 Chat Widget invoice. Not important at all.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Remove Billing Portal from my account permanently. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "Billing Portal", "needs_human": true}}
+{"text": "Customs is holding my API shipment. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Down for everyone right now. Dark mode in Payments makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Not important at all. Customs is holding my Dashboard shipment.", "label": {"category": "shipping", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Please let me pin favourites in Dashboard. Needs attention in the next few days.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Unsubscribe me from API and confirm by email. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "API", "needs_human": true}}
+{"text": "Tax is wrong on the $900 Chat Widget invoice. Low priority for us.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Down for everyone right now. Sync between Payments and my phone drops 29 records.", "label": {"category": "bug", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "A mobile widget for Mobile App would be great. It is hurting our revenue.", "label": {"category": "feature_request", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "It is hurting our revenue. Dark mode in Mobile App makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Remove Mobile App from my account permanently. It affects a few users.", "label": {"category": "cancellation", "priority": "medium", "product": "Mobile App", "needs_human": true}}
+{"text": "Please let me pin favourites in Payments. Low priority for us.", "label": {"category": "feature_request", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Login to API works on web but not on tablet. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "Coupon not applied, I paid $9 for Chat Widget. Our deadline is tomorrow.", "label": {"category": "billing", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Down for everyone right now. Remove Billing Portal from my account permanently.", "label": {"category": "cancellation", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "I am locked out of Chat Widget on my new phone. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Needs attention in the next few days. Sync between Payments and my phone drops 23 records.", "label": {"category": "bug", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "It affects a few users. Remove Payments from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "Payments", "needs_human": true}}
+{"text": "Low priority for us. Unsubscribe me from Chat Widget and confirm by email.", "label": {"category": "cancellation", "priority": "low", "product": "Chat Widget", "needs_human": true}}
+{"text": "Tax is wrong on the $49 Billing Portal invoice. It is hurting our revenue.", "label": {"category": "billing", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Needs attention in the next few days. Customs is holding my API shipment.", "label": {"category": "shipping", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "A mobile widget for Payments would be great. Needs attention in the next few days.", "label": {"category": "feature_request", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Not important at all. I am locked out of Mobile App on my new phone.", "label": {"category": "login", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "I am locked out of Chat Widget on my new phone. It affects a few users.", "label": {"category": "login", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Login to Dashboard works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Needs attention in the next few days. Dark mode in Payments makes the text unreadable.", "label": {"category": "bug", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Sync between Dashboard and my phone drops 29 records. Low priority for us.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "Down for everyone right now. Coupon not applied, I paid $120 for Billing Portal.", "label": {"category": "billing", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "It affects a few users. Please let me pin favourites in Dashboard.", "label": {"category": "feature_request", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Dark mode in Dashboard makes the text unreadable. Needs attention in the next few days.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Coupon not applied, I paid $99 for Payments. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Remove Billing Portal from my account permanently. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "I want to return the API device I received. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Tax is wrong on the $480 Chat Widget invoice.", "label": {"category": "billing", "priority": "high", "product": "Chat Widget", "needs_human": true}}
+{"text": "It affects a few users. Coupon not applied, I paid $49 for Dashboard.", "label": {"category": "billing", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Tax is wrong on the $9 API invoice. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Please let me pin favourites in API. Emergency: all users are locked out.", "label": {"category": "feature_request", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Please let me pin favourites in Billing Portal. Low priority for us.", "label": {"category": "feature_request", "priority": "low", "product": "Billing Portal", "needs_human": false}}
+{"text": "Needs attention in the next few days. Tax is wrong on the $19 Billing Portal invoice.", "label": {"category": "billing", "priority": "medium", "product": "Billing Portal", "needs_human": false}}
+{"text": "Unsubscribe me from Chat Widget and confirm by email. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "Chat Widget", "needs_human": true}}
+{"text": "It affects a few users. Coupon not applied, I paid $250 for Dashboard.", "label": {"category": "billing", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "Customs is holding my Payments shipment. It affects a few users.", "label": {"category": "shipping", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Low priority for us. Sync between Payments and my phone drops 16 records.", "label": {"category": "bug", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "It is hurting our revenue. A mobile widget for Chat Widget would be great.", "label": {"category": "feature_request", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Unsubscribe me from Chat Widget and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "I am locked out of API on my new phone. Down for everyone right now.", "label": {"category": "login", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "I want to return the Chat Widget device I received. Our deadline is tomorrow.", "label": {"category": "shipping", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Needs attention in the next few days. Remove Dashboard from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "Emergency: all users are locked out. Unsubscribe me from Mobile App and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Mobile App", "needs_human": true}}
+{"text": "Login to Mobile App works on web but not on tablet. Our deadline is tomorrow.", "label": {"category": "login", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Needs attention in the next few days. I want to return the Payments device I received.", "label": {"category": "shipping", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "It affects a few users. Coupon not applied, I paid $9 for Chat Widget.", "label": {"category": "billing", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Dark mode in Dashboard makes the text unreadable. It affects a few users.", "label": {"category": "bug", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Our deadline is tomorrow. I am locked out of Chat Widget on my new phone.", "label": {"category": "login", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Login to Chat Widget works on web but not on tablet. Low priority for us.", "label": {"category": "login", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "A mobile widget for Mobile App would be great. Low priority for us.", "label": {"category": "feature_request", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "It is hurting our revenue. I want to return the Billing Portal device I received.", "label": {"category": "shipping", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "I want to return the Chat Widget device I received. Emergency: all users are locked out.", "label": {"category": "shipping", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Not important at all. Tax is wrong on the $79 Payments invoice.", "label": {"category": "billing", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Customs is holding my Mobile App shipment. It affects a few users.", "label": {"category": "shipping", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Coupon not applied, I paid $79 for Dashboard. It is hurting our revenue.", "label": {"category": "billing", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Sync between Dashboard and my phone drops 24 records. Low priority for us.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "It affects a few users. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Needs attention in the next few days. A mobile widget for Payments would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Payments", "needs_human": false}}
+{"text": "Sync between Dashboard and my phone drops 4 records. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Login to Chat Widget works on web but not on tablet. Down for everyone right now.", "label": {"category": "login", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "A mobile widget for API would be great. Needs attention in the next few days.", "label": {"category": "feature_request", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "It affects a few users. Unsubscribe me from Mobile App and confirm by email.", "label": {"category": "cancellation", "priority": "medium", "product": "Mobile App", "needs_human": true}}
+{"text": "Our deadline is tomorrow. Unsubscribe me from Billing Portal and confirm by email.", "label": {"category": "cancellation", "priority": "high", "product": "Billing Portal", "needs_human": true}}
+{"text": "Coupon not applied, I paid $79 for Billing Portal. Our deadline is tomorrow.", "label": {"category": "billing", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Tax is wrong on the $29 API invoice. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "It is hurting our revenue. Customs is holding my Mobile App shipment.", "label": {"category": "shipping", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Dark mode in Billing Portal makes the text unreadable. Down for everyone right now.", "label": {"category": "bug", "priority": "urgent", "product": "Billing Portal", "needs_human": true}}
+{"text": "Unsubscribe me from Chat Widget and confirm by email. Emergency: all users are locked out.", "label": {"category": "cancellation", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Remove Mobile App from my account permanently. Not important at all.", "label": {"category": "cancellation", "priority": "low", "product": "Mobile App", "needs_human": true}}
+{"text": "It affects a few users. A mobile widget for Mobile App would be great.", "label": {"category": "feature_request", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "It is hurting our revenue. I want to return the Billing Portal device I received.", "label": {"category": "shipping", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Login to Mobile App works on web but not on tablet. Not important at all.", "label": {"category": "login", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "I want to return the Payments device I received. Down for everyone right now.", "label": {"category": "shipping", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Down for everyone right now. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "It affects a few users. I am locked out of Chat Widget on my new phone.", "label": {"category": "login", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Unsubscribe me from Mobile App and confirm by email. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "Mobile App", "needs_human": true}}
+{"text": "It is hurting our revenue. Login to Billing Portal works on web but not on tablet.", "label": {"category": "login", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Down for everyone right now. Dark mode in Chat Widget makes the text unreadable.", "label": {"category": "bug", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Login to Payments works on web but not on tablet. Emergency: all users are locked out.", "label": {"category": "login", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Not important at all. A mobile widget for Payments would be great.", "label": {"category": "feature_request", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Unsubscribe me from API and confirm by email. Low priority for us.", "label": {"category": "cancellation", "priority": "low", "product": "API", "needs_human": true}}
+{"text": "It affects a few users. I want to return the Chat Widget device I received.", "label": {"category": "shipping", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "Our deadline is tomorrow. Dark mode in Billing Portal makes the text unreadable.", "label": {"category": "bug", "priority": "high", "product": "Billing Portal", "needs_human": false}}
+{"text": "Emergency: all users are locked out. I want to return the API device I received.", "label": {"category": "shipping", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Please let me pin favourites in Mobile App. Low priority for us.", "label": {"category": "feature_request", "priority": "low", "product": "Mobile App", "needs_human": false}}
+{"text": "Please let me pin favourites in Chat Widget. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Low priority for us. Unsubscribe me from Mobile App and confirm by email.", "label": {"category": "cancellation", "priority": "low", "product": "Mobile App", "needs_human": true}}
+{"text": "Needs attention in the next few days. I want to return the Dashboard device I received.", "label": {"category": "shipping", "priority": "medium", "product": "Dashboard", "needs_human": false}}
+{"text": "Unsubscribe me from Chat Widget and confirm by email. Our deadline is tomorrow.", "label": {"category": "cancellation", "priority": "high", "product": "Chat Widget", "needs_human": true}}
+{"text": "Coupon not applied, I paid $120 for Dashboard. It affects a few users.", "label": {"category": "billing", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "Coupon not applied, I paid $99 for Chat Widget. Needs attention in the next few days.", "label": {"category": "billing", "priority": "medium", "product": "Chat Widget", "needs_human": false}}
+{"text": "A mobile widget for Payments would be great. Not important at all.", "label": {"category": "feature_request", "priority": "low", "product": "Payments", "needs_human": false}}
+{"text": "Unsubscribe me from Dashboard and confirm by email. Needs attention in the next few days.", "label": {"category": "cancellation", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "Dark mode in API makes the text unreadable. Emergency: all users are locked out.", "label": {"category": "bug", "priority": "urgent", "product": "API", "needs_human": true}}
+{"text": "Customs is holding my Mobile App shipment. It is hurting our revenue.", "label": {"category": "shipping", "priority": "high", "product": "Mobile App", "needs_human": false}}
+{"text": "Tax is wrong on the $250 Payments invoice. Emergency: all users are locked out.", "label": {"category": "billing", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "It is hurting our revenue. Unsubscribe me from Payments and confirm by email.", "label": {"category": "cancellation", "priority": "high", "product": "Payments", "needs_human": true}}
+{"text": "It affects a few users. Unsubscribe me from Chat Widget and confirm by email.", "label": {"category": "cancellation", "priority": "medium", "product": "Chat Widget", "needs_human": true}}
+{"text": "Sync between Dashboard and my phone drops 27 records. It is hurting our revenue.", "label": {"category": "bug", "priority": "high", "product": "Dashboard", "needs_human": false}}
+{"text": "Needs attention in the next few days. Coupon not applied, I paid $29 for Mobile App.", "label": {"category": "billing", "priority": "medium", "product": "Mobile App", "needs_human": false}}
+{"text": "Dark mode in Chat Widget makes the text unreadable. It is hurting our revenue.", "label": {"category": "bug", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "It is hurting our revenue. I want to return the Chat Widget device I received.", "label": {"category": "shipping", "priority": "high", "product": "Chat Widget", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Unsubscribe me from Dashboard and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Dashboard", "needs_human": true}}
+{"text": "Needs attention in the next few days. I am locked out of API on my new phone.", "label": {"category": "login", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "Sync between Dashboard and my phone drops 3 records. Not important at all.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
+{"text": "It affects a few users. I want to return the API device I received.", "label": {"category": "shipping", "priority": "medium", "product": "API", "needs_human": false}}
+{"text": "It affects a few users. Remove Dashboard from my account permanently.", "label": {"category": "cancellation", "priority": "medium", "product": "Dashboard", "needs_human": true}}
+{"text": "It is hurting our revenue. I am locked out of Payments on my new phone.", "label": {"category": "login", "priority": "high", "product": "Payments", "needs_human": false}}
+{"text": "Emergency: all users are locked out. Unsubscribe me from Chat Widget and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Chat Widget", "needs_human": true}}
+{"text": "Sync between API and my phone drops 27 records. Low priority for us.", "label": {"category": "bug", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Down for everyone right now. Unsubscribe me from Payments and confirm by email.", "label": {"category": "cancellation", "priority": "urgent", "product": "Payments", "needs_human": true}}
+{"text": "Tax is wrong on the $99 Chat Widget invoice. Not important at all.", "label": {"category": "billing", "priority": "low", "product": "Chat Widget", "needs_human": false}}
+{"text": "Low priority for us. Dark mode in API makes the text unreadable.", "label": {"category": "bug", "priority": "low", "product": "API", "needs_human": false}}
+{"text": "Not important at all. Dark mode in Dashboard makes the text unreadable.", "label": {"category": "bug", "priority": "low", "product": "Dashboard", "needs_human": false}}
